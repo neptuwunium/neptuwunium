@@ -1,4 +1,4 @@
-Hi~ I'm a **C#, C++, Rust and Swift** software architect!
+Hi~ I'm a **C#, C++, and Rust** software architect!
 
 Specializing in reverse engineering games and constructing data pipelines, while currently exploring game engine architecture, 3D modeling and game design.
 
